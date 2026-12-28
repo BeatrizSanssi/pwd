@@ -20,6 +20,6 @@
   "private": true,
   "devDependencies": {
     "@lnu/eslint-config": "^1.1.10",
-    "vite": "^8.1.5"
+    "vite": "^8.1.7"
   }
 }
